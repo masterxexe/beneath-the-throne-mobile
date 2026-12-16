@@ -99,6 +99,7 @@ The equivalent local commits have different object IDs because the checkpoints w
 | `btt-web-playtest/src/` | Gameplay, state, UI, and thin WebMCP adapter |
 | `btt-web-playtest/assets/` | Artwork and item/portrait/location media |
 | `btt-web-playtest/scripts/` | Local QA, artifact preparation, and art tooling |
+| `android-wrapper/` | Capacitor Android package for any static web folder. See its README for the Play closed-test checklist. |
 
 See `btt-web-playtest/README.md` for the detailed architecture, save model, systems map, WebMCP routing, and QA notes.
 

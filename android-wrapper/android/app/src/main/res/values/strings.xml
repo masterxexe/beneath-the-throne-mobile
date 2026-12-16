@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">The Hollow Crown</string>
+    <string name="title_activity_main">The Hollow Crown</string>
+    <string name="package_name">com.hillbillyai.hollowcrown</string>
+    <string name="custom_url_scheme">com.hillbillyai.hollowcrown</string>
+</resources>
